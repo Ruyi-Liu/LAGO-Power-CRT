@@ -39,12 +39,13 @@ Each script runs in parallel. Set `n_cores` near the top to suit the machine.
 
 ## Requirements
 
-R with `lme4`, `dplyr`, `openxlsx`, `statmod`, `rje`, `NlcOptim` and `parallel`.
+R with `lme4`, `dplyr`, `openxlsx`, `statmod`, `rje`, `NlcOptim`, `cli` and `parallel`.
 
 ## The bundled LAGO package
 
 `R/LAGO_rand_effect/LAGO-R-Package-rand/` is a modified version of the LAGO
-optimization package. It is included so that the simulations run without a separate installation. The
+optimization package by Ante Bing, Minh Bui and Jingyu Cui (maintainer Ante
+Bing), modified in 2026 and distributed here under GPL-3. It is included so that the simulations run without a separate installation. The
 modification fits a logistic mixed model with a random cluster effect in place of a
 pooled logistic regression, and evaluates the outcome goal constraint on the
 cluster-averaged scale by integrating the fitted cluster-specific probability over
